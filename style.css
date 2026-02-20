@@ -3,6 +3,8 @@ body{
     color: rgb(0, 248, 21);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-image: url("assets/batman.gif");
+    background-size: cover;
+    background-repeat:no-repeat;
 }
 img {
     width: 200px;
