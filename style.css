@@ -1,5 +1,7 @@
 body{
     background-color: rgb(19, 32, 216);
+    color: rgb(255, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 img {
     width: 200px;
