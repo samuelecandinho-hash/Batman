@@ -1,0 +1,23 @@
+
+        body {
+            background-color: rgb(0, 0, 0);
+            background-repeat: no-repeat;
+            background-image: url("assets/batman.gif");
+            background-size: cover;
+            animation: moveit 999999s linear infinite;
+        }
+            @keyframes moveit {
+                from { background-position: top left; }
+                to { background-position: bottom right; }
+            }
+    
+        h1 {
+            color: white;
+            text-align: center;
+            font-family: 'Arial';
+        }
+        p {
+            color: rgb(0, 255, 55);
+            text-align:left;
+            font-family: 'Arial';
+        }
